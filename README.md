@@ -1,3 +1,3 @@
-# orbit-network
+# Orbit Nerwork
 
-[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-fsddexat)
+The ultimate team building, collaboration, work quality and workforce recruitment platform for the future of African intelligence.
